@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Jasmine's Module 2 Learning Page</title>
+    <meta charset="UTF-8" />
+    <meta name="description" content="I am learning how to code." />
+    <meta name="keywords" content="HTML, CSS, JavaScript" />
+    <meta name="author" content="Jasmine Hinds" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+
+      td {
+        background-color: pink;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>My HTML learning journey</h1>
+    <article>
+      <h2>Learning elements - div, span, p, pre, ul, li, ol, article</h2>
+      <div>Html</div>
+      <div>Css</div>
+      <div>JavaScript</div>
+      <span>Html</span> <span>Css</span> <span>JavaScript</span>
+
+      <p>p represents paragraph without preserving spacing</p>
+      <pre>Text in a pre element is displayed in a fixed-width font, and it preserves both spaces and line breaks</pre>
+
+      <ul>
+        <li>Cat</li>
+        <li>Dog</li>
+        <li>Frog</li>
+        <li>Mouse</li>
+      </ul>
+
+      <ol>
+        <li>Cat</li>
+        <li>Dog</li>
+        <li>
+          Frog
+          <ul>
+            <li>Green Tree Frog</li>
+            <li>Red-eyed Tree Frog</li>
+          </ul>
+        </li>
+      </ol>
+    </article>
+
+    <article>
+      <h2>Learning elements - tables</h2>
+      <table>
+        <thead>
+          <tr>
+            <th colspan="2">First header</th>
+            <th>Second header</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>First cell - first row</td>
+            <td>Second cell - first row</td>
+            <td>Third cell - first row</td>
+          </tr>
+          <tr>
+            <td rowspan="2">First cell - second row</td>
+            <td>Second cell - second row</td>
+            <td>Third cell - second row</td>
+          </tr>
+          <tr>
+            <td>First cell - third row</td>
+            <td>Second cell - third row</td>
+            <td>Third cell - third row</td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+
+    <article>
+      <h2>Learning elements - img, vid, audio</h2>
+      <img
+        src="https://www.animalbehaviorcollege.com/wp-content/uploads/2015/05/chihuahua.jpg"
+        alt="Chihuahua"
+        width="250"
+        height="200"
+      />
+      <img
+        src="assets/html_lab_image.jpg"
+        alt="Sunset"
+        width="250"
+        height="200"
+      />
+      <video autoplay width="250">
+        <source src="/assets/flower.webm" type="video/webm" />
+        Sorry, your browser doesn't support embedded videos.
+      </video>
+      <audio
+        autoplay
+        src="/assets/t-rex-roar.mp3"
+        figure="Audio of a T-Rex roaring"
+        figcaption="Audio of a T-Rex roaring"
+      >
+        Your browser does not support the <code>audio</code> element.
+      </audio>
+    </article>
+
+    <header>
+      <nav>
+        <!-- works like <a href="/index.html">Home</a> -->
+        <a href="/">Home</a>
+        <a href="/form.html">Form</a>
+      </nav>
+    </header>
+
+    <main></main>
+
+    <footer>Copyright &copy; 2024</footer>
+  </body>
+</html>

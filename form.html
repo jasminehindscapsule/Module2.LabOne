@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head> </head>
+
+  <body>
+    <form method="POST" action="http://localhost:3000/profile">
+      <div>
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" required />
+      </div>
+
+      <div>
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" required />
+      </div>
+
+      <div>
+        <input type="radio" id="javaScript" name="codingLanguage" value="JavaScript" required />
+        <label for="javaScript">JavaScript</label>
+      </div>
+      <div>
+        <input type="radio" id="python" name="codingLanguage" value="Python" required />
+        <label for="python">Python</label>
+      </div>
+      <div>
+        <input type="radio" id="HTML" name="codingLanguage" value="HTML" required />
+        <label for="HTML">HTML</label>
+      </div>
+
+      <div>
+        <input type="checkbox" id="car" name="vehicleType" value="car" />
+        <label for="car">Car</label>
+      </div>
+      <div>
+        <input type="checkbox" id="boat" name="vehicleType" value="boat" />
+        <label for="boat">Boat</label>
+      </div>
+      <div>
+        <input type="checkbox" id="motorcycle" name="vehicleType" value="motorcycle" />
+        <label for="motorcycle">Motorcycle</label>
+      </div>
+
+      <div>
+        <select name="carBrand" id="carBrand" required>
+          <option value="">Select a car brand</option>
+          <option value="ford">Ford</option>
+          <option value="toyota">Toyota</option>
+          <option value="honda">Honda</option>
+          <option value="porsche">Porsche</option>
+        </select>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <header>
+      <nav>
+        <!-- works like <a href="/index.html">Home</a> -->
+        <a href="/">Home</a>
+        <a href="/form.html">Form</a>
+      </nav>
+    </header>
+
+    <main></main>
+
+    <footer>Copyright &copy; 2024</footer>
+  </body>
+</html>
